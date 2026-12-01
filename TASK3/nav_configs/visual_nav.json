@@ -1,0 +1,10 @@
+{
+  "home_color": "#008000",
+  "ideal_speed_mps": 20,
+  "draw_overlay": true,
+  "draw_route_to_next": true,
+  "draw_trail": true,
+  "auto_return_home": true,
+  "show_ideal_point": true,
+  "use_visual_odometry": true
+}
